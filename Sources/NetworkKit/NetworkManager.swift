@@ -5,7 +5,7 @@ import Foundation
 public actor NetworkManager {
     /// The global configuration settings for NetworkKit.
     /// This property stores the current configuration used for all network requests.
-    public static var configuration = Configuration()
+    nonisolated(unsafe) public static var configuration = Configuration()
 
     /// Configures NetworkKit with default settings.
     /// Default settings include:
